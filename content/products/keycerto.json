@@ -18,12 +18,12 @@
     {
       "platform": "steam",
       "primary": true,
-      "label": "Wishlist on Steam",
+      "label": "View the full game on Steam",
       "labels": {
-        "en": "Wishlist on Steam",
-        "ko": "Steam에서 찜하기",
-        "ja": "Steamでウィッシュリストに追加",
-        "zh-TW": "在 Steam 加入願望清單"
+        "en": "View the full game on Steam",
+        "ko": "Steam 본편 보기",
+        "ja": "Steamで製品版を見る",
+        "zh-TW": "在 Steam 查看正式版"
       },
       "url": "https://store.steampowered.com/app/5469410/?utm_source=homepage&utm_medium=web&utm_campaign=keycerto_launch_20261215&utm_content=product_page"
     },
