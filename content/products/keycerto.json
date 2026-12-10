@@ -1,7 +1,7 @@
 {
   "slug": "keycerto",
   "kind": "game",
-  "status": "in-development",
+  "status": "coming-soon",
   "platforms": [
     "windows",
     "steam"
@@ -26,6 +26,17 @@
         "zh-TW": "在 Steam 加入願望清單"
       },
       "url": "https://store.steampowered.com/app/5469410/?utm_source=homepage&utm_medium=web&utm_campaign=keycerto_launch_20261215&utm_content=product_page"
+    },
+    {
+      "platform": "steam",
+      "label": "Play the free demo on Steam",
+      "labels": {
+        "en": "Play the free demo on Steam",
+        "ko": "Steam 무료 데모 플레이",
+        "ja": "Steamで無料体験版をプレイ",
+        "zh-TW": "在 Steam 遊玩免費試玩版"
+      },
+      "url": "https://store.steampowered.com/app/5735930/KEYCERTO_Demo/?utm_source=homepage&utm_medium=web&utm_campaign=keycerto_launch_20261215&utm_content=demo_link"
     }
   ],
   "legal": [],
@@ -91,8 +102,8 @@
       ],
       "faq": [
         {
-          "question": "Which platforms is KEYCERTO being developed for?",
-          "answer": "KEYCERTO is in development for Windows PC on Steam, with release planned for December 15, 2026 (Pacific Time). Check the Steam page for the latest release updates."
+          "question": "When and where can I play KEYCERTO?",
+          "answer": "The full game is scheduled to launch for Windows PC on Steam on December 15, 2026 (Pacific Time). The free Steam demo is available now."
         },
         {
           "question": "Can I play my own music?",
@@ -170,8 +181,8 @@
       ],
       "faq": [
         {
-          "question": "어떤 플랫폼으로 개발 중인가요?",
-          "answer": "KEYCERTO는 Steam을 통한 Windows PC용으로 개발 중이며, 2026년 12월 16일(한국 시간) 출시 예정입니다. 최신 출시 소식은 Steam 페이지에서 확인해 주세요."
+          "question": "KEYCERTO는 언제 어디서 플레이할 수 있나요?",
+          "answer": "Windows PC용 본편은 2026년 12월 16일(한국 시간) Steam 출시 예정입니다. 무료 데모는 지금 플레이할 수 있습니다. 한국 판매 일정은 별도 안내합니다."
         },
         {
           "question": "제가 만든 곡으로 플레이할 수 있나요?",
@@ -249,8 +260,8 @@
       ],
       "faq": [
         {
-          "question": "KEYCERTOはどのプラットフォーム向けに開発されていますか？",
-          "answer": "KEYCERTOは、Steamで配信するWindows PC向けに開発中で、2026年12月16日（日本時間）の発売を予定しています。最新の発売情報はSteamページでご確認ください。"
+          "question": "KEYCERTOはいつ、どこで遊べますか？",
+          "answer": "Windows PC向けの製品版は、2026年12月16日（日本時間）にSteamで発売予定です。無料体験版は現在Steamでプレイできます。"
         },
         {
           "question": "自分の音楽で遊べますか？",
@@ -328,8 +339,8 @@
       ],
       "faq": [
         {
-          "question": "KEYCERTO 正在為哪些平台開發？",
-          "answer": "KEYCERTO 正在開發透過 Steam 推出的 Windows PC 版本，預計於2026年12月16日（台灣時間）推出。最新推出資訊請見 Steam 頁面。"
+          "question": "何時可以遊玩 KEYCERTO？支援哪些平台？",
+          "answer": "Windows PC 正式版預計於 2026 年 12 月 16 日（台灣時間）在 Steam 推出。目前即可在 Steam 遊玩免費試玩版。"
         },
         {
           "question": "可以用自己的音樂遊玩嗎？",
@@ -352,34 +363,34 @@
       {
         "src": "/assets/keycerto/01_one_key_fantaisie.webp",
         "caption": "One-key · Follow the beat",
-        "alt": "One-key · Follow the beat — actual KEYCERTO development gameplay"
+        "alt": "One-key · Follow the beat — actual KEYCERTO gameplay"
       },
       {
         "src": "/assets/keycerto/03_two_key_turkish.webp",
         "caption": "Two-key · Divide the rhythm",
-        "alt": "Two-key · Divide the rhythm — actual KEYCERTO development gameplay"
+        "alt": "Two-key · Divide the rhythm — actual KEYCERTO gameplay"
       },
       {
         "src": "/assets/keycerto/05_typing_minuet.webp",
         "caption": "Typing · Play the words",
-        "alt": "Typing · Play the words — actual KEYCERTO development gameplay"
+        "alt": "Typing · Play the words — actual KEYCERTO gameplay"
       }
     ],
     "ko": [
       {
         "src": "/assets/keycerto/01_one_key_fantaisie.webp",
         "caption": "1키 · 박자에 집중하기",
-        "alt": "1키 · 박자에 집중하기 — KEYCERTO 개발 중 실제 플레이 화면"
+        "alt": "1키 · 박자에 집중하기 — KEYCERTO 실제 플레이 화면"
       },
       {
         "src": "/assets/keycerto/03_two_key_turkish.webp",
         "caption": "2키 · 두 입력으로 리듬 나누기",
-        "alt": "2키 · 두 입력으로 리듬 나누기 — KEYCERTO 개발 중 실제 플레이 화면"
+        "alt": "2키 · 두 입력으로 리듬 나누기 — KEYCERTO 실제 플레이 화면"
       },
       {
         "src": "/assets/keycerto/05_typing_minuet.webp",
         "caption": "타이핑 · 문장으로 연주하기",
-        "alt": "타이핑 · 문장으로 연주하기 — KEYCERTO 개발 중 실제 플레이 화면"
+        "alt": "타이핑 · 문장으로 연주하기 — KEYCERTO 실제 플레이 화면"
       }
     ],
     "ja": [

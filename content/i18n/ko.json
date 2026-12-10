@@ -15,7 +15,7 @@
   },
   "home": {
     "title": "Player Zero — 게임과 앱",
-    "description": "Player Zero는 게임과 앱을 만듭니다. 자작곡으로도 플레이할 수 있는 키보드 리듬 게임 KEYCERTO와, 여러 나라의 풍경과 날씨, 펫이 함께하는 컴패니언 앱 Meloom을 개발하고 있습니다.",
+    "description": "Steam 출시 예정인 키보드 리듬 게임 KEYCERTO와 풍경·날씨·펫이 함께하는 컴패니언 앱 Meloom을 소개합니다.",
     "catalog": "게임과 앱",
     "catalogLink": "전체 제품",
     "aboutTitle": "회사 소개",
@@ -35,8 +35,8 @@
   },
   "products": {
     "title": "제품",
-    "description": "Player Zero가 개발 중인 게임 KEYCERTO와 컴패니언 앱 Meloom의 플랫폼, 개발 현황, 사용 방법을 소개합니다.",
-    "lead": "Player Zero가 만들고 있는 게임과 앱, 그리고 각 제품이 개발 중인 플랫폼입니다.",
+    "description": "KEYCERTO와 Meloom의 지원 플랫폼, 출시 현황, 사용 방법을 소개합니다.",
+    "lead": "Player Zero의 게임과 앱, 지원 플랫폼과 출시 현황을 확인하세요.",
     "groupApps": "앱",
     "groupGames": "게임",
     "empty": "아직 등록된 제품이 없습니다."
@@ -135,7 +135,7 @@
         "watch": "플레이 영상 보기",
         "label": "{name} 플레이 영상",
         "open": "플레이 영상 열기",
-        "caption": "개발 중인 버전의 실제 플레이 화면"
+        "caption": "KEYCERTO 실제 플레이 화면"
       },
       "app": {
         "link": "제품 영상",

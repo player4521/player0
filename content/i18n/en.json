@@ -15,7 +15,7 @@
   },
   "home": {
     "title": "Player Zero — Games and apps",
-    "description": "Player Zero makes games and apps. In development: KEYCERTO, a keyboard rhythm game you can also play with your own music, and Meloom, a companion app with scenery from different countries, weather you can see and a pet.",
+    "description": "Explore KEYCERTO, the keyboard rhythm game coming to Steam, and Meloom, a companion app with scenery, weather and a pet.",
     "catalog": "Games and apps",
     "catalogLink": "All products",
     "aboutTitle": "Company",
@@ -35,8 +35,8 @@
   },
   "products": {
     "title": "Products",
-    "description": "KEYCERTO and Meloom: the game and the app Player Zero is developing, with platforms, status and how each one works.",
-    "lead": "Every game and app Player Zero is making, with the platforms each one is being developed for.",
+    "description": "Meet KEYCERTO and Meloom, with platform, release and gameplay information.",
+    "lead": "Explore our games and apps, their supported platforms and release status.",
     "groupApps": "Apps",
     "groupGames": "Games",
     "empty": "No products are listed yet."
@@ -135,7 +135,7 @@
         "watch": "Watch gameplay",
         "label": "{name} gameplay video",
         "open": "Open the gameplay video",
-        "caption": "Actual gameplay from the version in development"
+        "caption": "Actual KEYCERTO gameplay"
       },
       "app": {
         "link": "Product video",

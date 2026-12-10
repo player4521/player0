@@ -15,7 +15,7 @@
   },
   "home": {
     "title": "Player Zero — 遊戲與應用程式",
-    "description": "Player Zero 製作遊戲與應用程式。目前開發中的有：也能用自己的音樂遊玩的鍵盤節奏遊戲 KEYCERTO，以及有各國風景、看得見的天氣與寵物相伴的陪伴型應用程式 Meloom。",
+    "description": "認識即將登上 Steam 的鍵盤節奏遊戲 KEYCERTO，以及擁有各國風景、天氣與寵物的陪伴型應用程式 Meloom。",
     "catalog": "遊戲與應用程式",
     "catalogLink": "所有產品",
     "aboutTitle": "公司簡介",
@@ -35,8 +35,8 @@
   },
   "products": {
     "title": "產品",
-    "description": "Player Zero 正在開發的遊戲 KEYCERTO 與應用程式 Meloom：支援平台、開發狀態，以及各自的運作方式。",
-    "lead": "Player Zero 正在製作的每一款遊戲與應用程式，以及各自開發中的平台。",
+    "description": "了解 KEYCERTO 與 Meloom 的支援平台、推出狀態與使用方式。",
+    "lead": "查看 Player Zero 的遊戲與應用程式、支援平台及推出狀態。",
     "groupApps": "應用程式",
     "groupGames": "遊戲",
     "empty": "目前尚未列出任何產品。"
@@ -135,7 +135,7 @@
         "watch": "觀看遊玩影片",
         "label": "{name} 遊玩影片",
         "open": "開啟遊玩影片",
-        "caption": "開發中版本的實際遊玩畫面"
+        "caption": "KEYCERTO 實際遊玩畫面"
       },
       "app": {
         "link": "產品影片",

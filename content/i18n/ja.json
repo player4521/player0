@@ -15,7 +15,7 @@
   },
   "home": {
     "title": "Player Zero — ゲームとアプリ",
-    "description": "Player Zeroはゲームとアプリをつくっています。自作曲でも遊べるキーボードリズムゲームKEYCERTOと、いろいろな国の風景、目に見える天気、ペットと過ごすコンパニオンアプリMeloomを開発中です。",
+    "description": "Steamで発売予定のキーボードリズムゲームKEYCERTOと、各国の風景や天気、ペットと過ごせるアプリMeloomを紹介します。",
     "catalog": "ゲームとアプリ",
     "catalogLink": "すべての製品",
     "aboutTitle": "会社概要",
@@ -35,8 +35,8 @@
   },
   "products": {
     "title": "製品",
-    "description": "Player Zeroが開発中のゲームKEYCERTOとアプリMeloomについて、対応プラットフォーム、開発状況、それぞれの仕組みを紹介します。",
-    "lead": "Player Zeroがつくっているゲームとアプリを、それぞれ開発中のプラットフォームとあわせて紹介します。",
+    "description": "KEYCERTOとMeloomの対応プラットフォーム、発売状況、遊び方を紹介します。",
+    "lead": "Player Zeroのゲームとアプリの対応プラットフォームや発売状況を確認できます。",
     "groupApps": "アプリ",
     "groupGames": "ゲーム",
     "empty": "掲載中の製品はまだありません。"
@@ -135,7 +135,7 @@
         "watch": "プレイ動画を見る",
         "label": "{name}のプレイ動画",
         "open": "プレイ動画を開く",
-        "caption": "開発中バージョンの実際のプレイ画面"
+        "caption": "KEYCERTOの実際のプレイ映像"
       },
       "app": {
         "link": "製品動画",
