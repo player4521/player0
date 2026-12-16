@@ -1,7 +1,7 @@
 {
   "slug": "keycerto",
   "kind": "game",
-  "status": "coming-soon",
+  "status": "released",
   "platforms": [
     "windows",
     "steam"
@@ -103,7 +103,7 @@
       "faq": [
         {
           "question": "When and where can I play KEYCERTO?",
-          "answer": "The full game is scheduled to launch for Windows PC on Steam on December 15, 2026 (Pacific Time). The free Steam demo is available now."
+          "answer": "KEYCERTO is out now for Windows PC on Steam. It launched on December 15, 2026 (Pacific Time), and the free Steam demo is still available."
         },
         {
           "question": "Can I play my own music?",
@@ -118,7 +118,7 @@
           "answer": "Points you earn by playing collect keyboard parts such as housings and keycaps. Completing goals unlocks decorations for your stage."
         }
       ],
-      "releaseWindow": "Planned for December 15, 2026 (Pacific Time)"
+      "releaseWindow": "Released December 15, 2026 (Pacific Time)"
     },
     "ko": {
       "name": "KEYCERTO",
@@ -182,7 +182,7 @@
       "faq": [
         {
           "question": "KEYCERTO는 언제 어디서 플레이할 수 있나요?",
-          "answer": "Windows PC용 본편은 2026년 12월 16일(한국 시간) Steam 출시 예정입니다. 무료 데모는 지금 플레이할 수 있습니다. 한국 판매 일정은 별도 안내합니다."
+          "answer": "KEYCERTO는 2026년 12월 16일(한국 시간) Windows PC용으로 Steam에 출시되었습니다. 무료 데모도 계속 플레이할 수 있습니다."
         },
         {
           "question": "제가 만든 곡으로 플레이할 수 있나요?",
@@ -197,7 +197,7 @@
           "answer": "연주로 얻은 포인트로 하우징, 키캡 같은 키보드 부품을 모을 수 있습니다. 목표를 달성하면 무대를 꾸밀 소품이 열립니다."
         }
       ],
-      "releaseWindow": "2026년 12월 16일(한국 시간) 출시 예정"
+      "releaseWindow": "2026년 12월 16일(한국 시간) 출시"
     },
     "ja": {
       "name": "KEYCERTO",
@@ -261,7 +261,7 @@
       "faq": [
         {
           "question": "KEYCERTOはいつ、どこで遊べますか？",
-          "answer": "Windows PC向けの製品版は、2026年12月16日（日本時間）にSteamで発売予定です。無料体験版は現在Steamでプレイできます。"
+          "answer": "KEYCERTOは2026年12月16日（日本時間）、Windows PC向けにSteamで発売されました。無料体験版も引き続きプレイできます。"
         },
         {
           "question": "自分の音楽で遊べますか？",
@@ -276,7 +276,7 @@
           "answer": "プレイで獲得したポイントで、ハウジングやキーキャップなどのキーボードパーツを集められます。目標を達成すると、ステージの飾りが解放されます。"
         }
       ],
-      "releaseWindow": "2026年12月16日（日本時間）発売予定"
+      "releaseWindow": "2026年12月16日（日本時間）発売"
     },
     "zh-TW": {
       "name": "KEYCERTO",
@@ -340,7 +340,7 @@
       "faq": [
         {
           "question": "何時可以遊玩 KEYCERTO？支援哪些平台？",
-          "answer": "Windows PC 正式版預計於 2026 年 12 月 16 日（台灣時間）在 Steam 推出。目前即可在 Steam 遊玩免費試玩版。"
+          "answer": "KEYCERTO 已於 2026 年 12 月 16 日（台灣時間）在 Steam 推出 Windows PC 版，免費試玩版也仍可遊玩。"
         },
         {
           "question": "可以用自己的音樂遊玩嗎？",
@@ -355,7 +355,7 @@
           "answer": "遊玩賺到的點數可以用來收集外殼、鍵帽等鍵盤零件。完成目標則會解鎖舞台裝飾。"
         }
       ],
-      "releaseWindow": "預計於2026年12月16日（台灣時間）推出"
+      "releaseWindow": "2026年12月16日（台灣時間）推出"
     }
   },
   "galleries": {
