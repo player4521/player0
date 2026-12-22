@@ -121,6 +121,7 @@
       "releaseWindow": "Released December 15, 2026 (Pacific Time)"
     },
     "ko": {
+      "storeNote": "STOVE에서도 곧 출시합니다.",
       "name": "KEYCERTO",
       "summary": "내 키보드, 내 음악으로 즐기는 리듬 게임",
       "tagline": "1키부터 타이핑까지 음악을 연주하고, 자작곡에 리듬과 문장을 더해 나만의 플레이 곡도 만드세요.",
@@ -182,7 +183,7 @@
       "faq": [
         {
           "question": "KEYCERTO는 언제 어디서 플레이할 수 있나요?",
-          "answer": "KEYCERTO는 2026년 12월 16일(한국 시간) Windows PC용으로 Steam에 출시되었습니다. 무료 데모도 계속 플레이할 수 있습니다."
+          "answer": "KEYCERTO는 2026년 12월 16일(한국 시간) Windows PC용으로 Steam에 출시되었습니다. 무료 데모도 계속 플레이할 수 있습니다. STOVE에서도 출시할 예정입니다."
         },
         {
           "question": "제가 만든 곡으로 플레이할 수 있나요?",

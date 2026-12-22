@@ -275,6 +275,12 @@ def primary_product_link(product):
                  if link.get('primary') and link.get('url')), None)
 
 
+def store_note(copy):
+    """An upcoming store without a page to link to yet. Only languages that set it show it."""
+    note = copy.get('storeNote')
+    return f'<p class="store-note">{e(note)}</p>' if note else ''
+
+
 def eyebrow(label, number=None):
     prefix = f'<span class="section-number">{e(number)}</span>' if number else ''
     return f'<p class="eyebrow">{prefix}{e(label)}</p>'
@@ -348,6 +354,7 @@ def feature_stage(site, product, lang, copy):
     actions = button(detail, ui(site, lang, 'viewFeatured', name=name), bool(primary))
     if primary:
         actions = f'<div class="actions">{button(primary["url"], product_link_label(site, lang, primary))}{actions}</div>'
+    actions += store_note(copy)
     return f'''<section class="feature tone tone-{e(slug)}{'' if art else ' feature-plain'}" aria-labelledby="feature-{e(slug)}">
       <div class="feature-copy">
         <p class="feature-kicker">{e(kicker)}</p>
@@ -488,6 +495,7 @@ def project_row(site, product, lang, content):
         {paragraphs(copy.get('description', [])[:2])}
         {facts(site, lang, product)}
         <div class="actions">{primary_action}{button(detail, ui(site, lang, 'viewProduct', name=name), bool(primary))}{link_html}</div>
+        {store_note(copy)}
       </div>
     </article>'''
 
@@ -601,7 +609,7 @@ def detail(site, product, lang, shell, content, legal_docs):
           <p class="crumb"><a href="{site.url(lang, 'products')}">{e(site.t(lang, 'nav.products'))}</a><span aria-hidden="true">/</span><span>{e(name)}</span></p>
           <div class="product-hero-top">
             <div><p class="product-summary">{e(summary(copy))}</p><h1>{e(name)}</h1><p class="product-lead">{e(copy.get('tagline', ''))}</p></div>
-            <div class="product-hero-side">{facts(site, lang, product)}<div class="actions">{''.join(actions)}</div></div>
+            <div class="product-hero-side">{facts(site, lang, product)}<div class="actions">{''.join(actions)}</div>{store_note(copy)}</div>
           </div>
           {notice}
           {media}

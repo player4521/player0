@@ -246,6 +246,7 @@ a:hover { color: var(--t-accent); }
 .text-link { font-weight: 600; text-decoration: underline; text-decoration-color: var(--t-line); text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); text-underline-offset: .3em; overflow-wrap: anywhere; }
 .text-link:hover { text-decoration-color: currentColor; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.store-note { margin: 12px 0 0; font-size: 15px; font-weight: 600; }
 
 .meta { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0 0 14px; font-size: 14px; color: var(--t-muted); }
 .meta .status { display: inline-flex; align-items: center; gap: 7px; color: var(--t-ink); }
