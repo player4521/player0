@@ -9,7 +9,7 @@
   "order": 10,
   "featured": true,
   "images": {
-    "hero": "/assets/keycerto/hero.webp",
+    "hero": "/assets/keycerto/hero_minuet.webp",
     "heroAlt": "KEYCERTO gameplay: notes, a paper story and a keyboard on a concert stage",
     "cover": "/assets/keycerto/cover.webp",
     "coverAlt": "KEYCERTO official key art with the game title"
@@ -395,68 +395,68 @@
   "galleries": {
     "en": [
       {
-        "src": "/assets/keycerto/01_one_key_fantaisie.webp",
+        "src": "/assets/keycerto/01_one_key_minuet.webp",
         "caption": "One-key · Follow the beat",
         "alt": "One-key · Follow the beat — actual KEYCERTO gameplay"
       },
       {
-        "src": "/assets/keycerto/03_two_key_turkish.webp",
+        "src": "/assets/keycerto/03_two_key_minuet.webp",
         "caption": "Two-key · Divide the rhythm",
         "alt": "Two-key · Divide the rhythm — actual KEYCERTO gameplay"
       },
       {
-        "src": "/assets/keycerto/05_typing_minuet.webp",
+        "src": "/assets/keycerto/05_typing_minuet_hard.webp",
         "caption": "Typing · Play the words",
         "alt": "Typing · Play the words — actual KEYCERTO gameplay"
       }
     ],
     "ko": [
       {
-        "src": "/assets/keycerto/01_one_key_fantaisie.webp",
+        "src": "/assets/keycerto/01_one_key_minuet.webp",
         "caption": "1키 · 박자에 집중하기",
         "alt": "1키 · 박자에 집중하기 — KEYCERTO 실제 플레이 화면"
       },
       {
-        "src": "/assets/keycerto/03_two_key_turkish.webp",
+        "src": "/assets/keycerto/03_two_key_minuet.webp",
         "caption": "2키 · 두 입력으로 리듬 나누기",
         "alt": "2키 · 두 입력으로 리듬 나누기 — KEYCERTO 실제 플레이 화면"
       },
       {
-        "src": "/assets/keycerto/05_typing_minuet.webp",
+        "src": "/assets/keycerto/05_typing_minuet_hard.webp",
         "caption": "타이핑 · 문장으로 연주하기",
         "alt": "타이핑 · 문장으로 연주하기 — KEYCERTO 실제 플레이 화면"
       }
     ],
     "ja": [
       {
-        "src": "/assets/keycerto/01_one_key_fantaisie.webp",
+        "src": "/assets/keycerto/01_one_key_minuet.webp",
         "caption": "ワンキー",
         "alt": "KEYCERTO — ワンキー"
       },
       {
-        "src": "/assets/keycerto/03_two_key_turkish.webp",
+        "src": "/assets/keycerto/03_two_key_minuet.webp",
         "caption": "ツーキー",
         "alt": "KEYCERTO — ツーキー"
       },
       {
-        "src": "/assets/keycerto/05_typing_minuet.webp",
+        "src": "/assets/keycerto/05_typing_minuet_hard.webp",
         "caption": "タイピング",
         "alt": "KEYCERTO — タイピング"
       }
     ],
     "zh-TW": [
       {
-        "src": "/assets/keycerto/01_one_key_fantaisie.webp",
+        "src": "/assets/keycerto/01_one_key_minuet.webp",
         "caption": "單鍵",
         "alt": "KEYCERTO — 單鍵"
       },
       {
-        "src": "/assets/keycerto/03_two_key_turkish.webp",
+        "src": "/assets/keycerto/03_two_key_minuet.webp",
         "caption": "雙鍵",
         "alt": "KEYCERTO — 雙鍵"
       },
       {
-        "src": "/assets/keycerto/05_typing_minuet.webp",
+        "src": "/assets/keycerto/05_typing_minuet_hard.webp",
         "caption": "打字",
         "alt": "KEYCERTO — 打字"
       }
