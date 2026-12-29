@@ -42,6 +42,10 @@ all read the registry.
 Any of `images`, `links`, `legal` and `screenshots` may be omitted - the matching
 section disappears from the page.
 
+A link marked `"primary": true` is the main store button, and links marked `"buy": true`
+become store buttons next to it. Give a link `"languages": ["ko"]` when the store sells
+only there; `content.<lang>.platforms` overrides the platform list for that language.
+
 ## Adding a browser game
 
 Create one file in `content/play/<slug>.json`. Same shape, plus an embed:

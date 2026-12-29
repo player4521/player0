@@ -28,6 +28,19 @@
       "url": "https://store.steampowered.com/app/5469410/?utm_source=homepage&utm_medium=web&utm_campaign=keycerto_launch_20261215&utm_content=product_page"
     },
     {
+      "platform": "stove",
+      "buy": true,
+      "languages": [
+        "ko"
+      ],
+      "label": "Buy on STOVE",
+      "labels": {
+        "en": "Buy on STOVE",
+        "ko": "STOVE에서 구매"
+      },
+      "url": "https://store.onstove.com/ko/games/107269"
+    },
+    {
       "platform": "steam",
       "label": "Play the free demo on Steam",
       "labels": {
@@ -46,7 +59,7 @@
       "summary": "A rhythm game for your keyboard and your music",
       "tagline": "Play with one key, two keys or typing. Add rhythm and words to your own music to create a song you can play.",
       "description": [
-        "KEYCERTO is a rhythm game played on your keyboard. Choose one-key, two-key or typing for each song, keep time with classical melodies, lively ragtime and original pieces, and letters and short stories are written onto the page as you play.",
+        "KEYCERTO is a rhythm game played on your keyboard or an Xbox controller. Choose one-key, two-key or typing for each of its 71 songs, keep time with classical melodies, lively ragtime and original pieces, and letters and short stories are written onto the page as you play.",
         "Bring in your own audio, including your original songs, and turn it into a playable song by adding rhythm and words. Record and edit the timing while listening, try it out, then save your song or exchange it as a .keycerto file.",
         "The rest is yours to shape too: collect keyboard parts with the points you earn, unlock decorations for your stage by completing goals, and keep a record of each performance with certificates."
       ],
@@ -71,7 +84,7 @@
       "howTo": [
         {
           "title": "Choose a song and a mode",
-          "body": "Pick a song, then choose one-key, two-key or typing mode and a difficulty."
+          "body": "The tutorial comes first: finish three Easy songs to open song selection. Then pick a song, choose one-key, two-key or typing mode, and set the difficulty."
         },
         {
           "title": "Play in time",
@@ -114,6 +127,10 @@
           "answer": "Only in typing mode, where you type the English text yourself. One-key and two-key modes are about rhythm, not spelling."
         },
         {
+          "question": "Can I play with a controller?",
+          "answer": "Yes. You can use an Xbox controller in one-key, two-key and typing modes. In typing mode, press the buttons shown on the page. Some menu actions, such as searching for a song, need a keyboard or mouse."
+        },
+        {
           "question": "What do points and goals unlock?",
           "answer": "Points you earn by playing collect keyboard parts such as housings and keycaps. Completing goals unlocks decorations for your stage."
         }
@@ -121,12 +138,11 @@
       "releaseWindow": "Released December 15, 2026 (Pacific Time)"
     },
     "ko": {
-      "storeNote": "STOVE에서도 곧 출시합니다.",
       "name": "KEYCERTO",
       "summary": "내 키보드, 내 음악으로 즐기는 리듬 게임",
       "tagline": "1키부터 타이핑까지 음악을 연주하고, 자작곡에 리듬과 문장을 더해 나만의 플레이 곡도 만드세요.",
       "description": [
-        "KEYCERTO는 키보드로 연주하는 리듬 게임입니다. 곡마다 1키, 2키, 타이핑 중 방식을 골라 익숙한 클래식 선율과 경쾌한 래그타임, 오리지널 곡에 맞춰 연주하면, 종이 위에 편지와 짧은 이야기가 쓰여 나갑니다.",
+        "KEYCERTO는 키보드나 Xbox 게임패드로 연주하는 리듬 게임입니다. 71곡마다 1키, 2키, 타이핑 중 방식을 골라 익숙한 클래식 선율과 경쾌한 래그타임, 오리지널 곡에 맞춰 연주하면, 종이 위에 편지와 짧은 이야기가 쓰여 나갑니다.",
         "자작곡이나 직접 준비한 음원으로도 연주할 수 있습니다. 내장 편집기에 음악을 불러와 리듬과 문장을 붙이고, 나만의 플레이 곡으로 만들어 보세요. 음악을 들으며 리듬을 기록하고 편집한 뒤 시험 연주할 수 있으며, 완성한 곡은 저장하고 .keycerto 파일로 주고받을 수 있습니다.",
         "키보드와 무대도 취향대로 꾸밉니다. 연주로 얻은 포인트로 키보드 부품을 모으고, 목표를 달성해 무대 소품을 열며, 연주 결과는 기록과 증서로 남습니다."
       ],
@@ -151,7 +167,7 @@
       "howTo": [
         {
           "title": "곡과 방식 고르기",
-          "body": "곡을 고른 다음 1키, 2키, 타이핑 중 입력 방식과 난이도를 선택하세요."
+          "body": "처음에는 튜토리얼에서 쉬움 난이도로 세 곡을 완주하면 곡 선택이 열립니다. 그다음 곡을 고르고 1키, 2키, 타이핑 중 입력 방식과 난이도를 선택하세요."
         },
         {
           "title": "박자에 맞춰 연주하기",
@@ -183,7 +199,7 @@
       "faq": [
         {
           "question": "KEYCERTO는 언제 어디서 플레이할 수 있나요?",
-          "answer": "KEYCERTO는 2026년 12월 16일(한국 시간) Windows PC용으로 Steam에 출시되었습니다. 무료 데모도 계속 플레이할 수 있습니다. STOVE에서도 출시할 예정입니다."
+          "answer": "Windows PC용으로 Steam과 STOVE에서 구매할 수 있습니다. Steam에는 2026년 12월 16일, STOVE에는 12월 26일(한국 시간)에 출시되었습니다. STOVE 버전은 한국에서만 판매하며, 업데이트가 적용되는 시점은 Steam과 다를 수 있습니다. 무료 데모는 Steam에서 플레이할 수 있습니다."
         },
         {
           "question": "제가 만든 곡으로 플레이할 수 있나요?",
@@ -194,18 +210,27 @@
           "answer": "타이핑 모드에서만 영문 문장을 직접 입력합니다. 1키와 2키 모드는 철자가 아니라 리듬에 집중하는 방식입니다."
         },
         {
+          "question": "게임패드로도 연주할 수 있나요?",
+          "answer": "네. Xbox 게임패드로 1키, 2키, 타이핑 모드를 모두 연주할 수 있습니다. 타이핑 모드에서는 종이에 표시되는 버튼을 누르세요. 곡 검색 등 일부 메뉴에서는 키보드나 마우스가 필요합니다."
+        },
+        {
           "question": "포인트와 목표로 무엇을 얻나요?",
           "answer": "연주로 얻은 포인트로 하우징, 키캡 같은 키보드 부품을 모을 수 있습니다. 목표를 달성하면 무대를 꾸밀 소품이 열립니다."
         }
       ],
-      "releaseWindow": "2026년 12월 16일(한국 시간) 출시"
+      "releaseWindow": "2026년 12월 16일(한국 시간) 출시",
+      "platforms": [
+        "windows",
+        "steam",
+        "stove"
+      ]
     },
     "ja": {
       "name": "KEYCERTO",
       "summary": "自分のキーボードと音楽で遊ぶリズムゲーム",
       "tagline": "ワンキー、ツーキー、タイピングで演奏。自分の音楽にリズムと言葉を加えて、遊べる曲もつくれます。",
       "description": [
-        "KEYCERTOは、キーボードで演奏するリズムゲームです。曲ごとにワンキー、ツーキー、タイピングから遊び方を選び、クラシックの旋律や軽快なラグタイム、オリジナル曲に合わせてリズムを刻むと、演奏にあわせて紙の上に手紙や短い物語が綴られていきます。",
+        "KEYCERTOは、キーボードやXboxコントローラーで演奏するリズムゲームです。全71曲、曲ごとにワンキー、ツーキー、タイピングから遊び方を選び、クラシックの旋律や軽快なラグタイム、オリジナル曲に合わせてリズムを刻むと、演奏にあわせて紙の上に手紙や短い物語が綴られていきます。",
         "自作曲を含む手持ちの音源を取り込み、リズムと言葉を加えて、遊べる曲に仕上げることもできます。音楽を聴きながらタイミングを記録・編集して試し弾きし、完成した曲は保存したり、.keycertoファイルとしてやり取りしたりできます。",
         "ほかの部分も自分好みに。獲得したポイントでキーボードのパーツを集め、目標を達成してステージの飾りを解放し、演奏ごとの記録を証書として残せます。"
       ],
@@ -230,7 +255,7 @@
       "howTo": [
         {
           "title": "曲とモードを選ぶ",
-          "body": "曲を選び、ワンキー、ツーキー、タイピングのいずれかのモードと難易度を選びます。"
+          "body": "最初はチュートリアルです。「やさしい」で3曲を最後まで演奏すると、曲選択が開きます。そのあとは曲を選び、ワンキー、ツーキー、タイピングのいずれかのモードと難易度を選びます。"
         },
         {
           "title": "リズムに合わせて演奏する",
@@ -273,6 +298,10 @@
           "answer": "英文を自分で入力するのはタイピングモードだけです。ワンキーとツーキーのモードは、スペルではなくリズムに集中するモードです。"
         },
         {
+          "question": "コントローラーで遊べますか？",
+          "answer": "はい。Xboxコントローラーで、ワンキー、ツーキー、タイピングのすべてのモードを演奏できます。タイピングモードでは、紙に表示されたボタンを押します。曲の検索など、一部のメニュー操作にはキーボードかマウスが必要です。"
+        },
+        {
           "question": "ポイントや目標で何が手に入りますか？",
           "answer": "プレイで獲得したポイントで、ハウジングやキーキャップなどのキーボードパーツを集められます。目標を達成すると、ステージの飾りが解放されます。"
         }
@@ -284,7 +313,7 @@
       "summary": "用你的鍵盤和你的音樂遊玩的節奏遊戲",
       "tagline": "用單鍵、雙鍵或打字來演奏。為自己的音樂加上節奏和文字，打造一首可以遊玩的曲子。",
       "description": [
-        "KEYCERTO 是一款用鍵盤演奏的節奏遊戲。每首曲子都能從單鍵、雙鍵或打字中選擇玩法，跟著古典旋律、輕快的拉格泰姆和原創曲目打出節拍，演奏的同時，信件和短篇故事也會一字一句寫在紙上。",
+        "KEYCERTO 是一款用鍵盤或 Xbox 控制器演奏的節奏遊戲。全部 71 首曲子都能從單鍵、雙鍵或打字中選擇玩法，跟著古典旋律、輕快的拉格泰姆和原創曲目打出節拍，演奏的同時，信件和短篇故事也會一字一句寫在紙上。",
         "你也可以匯入自己的音訊，包括原創歌曲，加上節奏和文字，變成可以遊玩的曲子。一邊聆聽一邊記錄並編輯時間點，試玩之後，再儲存曲子或以 .keycerto 檔案交換。",
         "其他部分也能隨你打造：用賺到的點數收集鍵盤零件，完成目標解鎖舞台裝飾，並以證書記錄每一次的演奏。"
       ],
@@ -309,7 +338,7 @@
       "howTo": [
         {
           "title": "選擇曲目和模式",
-          "body": "選一首曲子，再選擇單鍵、雙鍵或打字模式以及難度。"
+          "body": "首次遊玩會先進入教學，以簡單難度完成三首曲子後即可開啟選曲。接著選一首曲子，再選擇單鍵、雙鍵或打字模式以及難度。"
         },
         {
           "title": "跟著節拍演奏",
@@ -350,6 +379,10 @@
         {
           "question": "一定要用英文打字嗎？",
           "answer": "只有打字模式需要親手輸入英文文字。單鍵和雙鍵模式著重的是節奏，而不是拼字。"
+        },
+        {
+          "question": "可以用控制器遊玩嗎？",
+          "answer": "可以。單鍵、雙鍵和打字模式都能使用 Xbox 控制器。在打字模式中，請按下紙上顯示的按鈕。搜尋曲目等部分選單操作需要鍵盤或滑鼠。"
         },
         {
           "question": "點數和目標可以解鎖什麼？",

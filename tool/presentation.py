@@ -53,7 +53,8 @@ def copy_for(site, product, lang):
 
 
 def platforms(site, lang, product):
-    return ' · '.join(site.t(lang, 'platform.' + value) for value in product.get('platforms', []))
+    values = copy_for(site, product, lang).get('platforms') or product.get('platforms', [])
+    return ' · '.join(site.t(lang, 'platform.' + value) for value in values)
 
 
 def status(site, lang, product):
@@ -275,10 +276,22 @@ def primary_product_link(product):
                  if link.get('primary') and link.get('url')), None)
 
 
-def store_note(copy):
-    """An upcoming store without a page to link to yet. Only languages that set it show it."""
-    note = copy.get('storeNote')
-    return f'<p class="store-note">{e(note)}</p>' if note else ''
+def product_links(product, lang):
+    """The links offered in this language. A link without `languages` is offered in all of them."""
+    return [link for link in product.get('links', []) if lang in link.get('languages', [lang])]
+
+
+def store_buttons(site, lang, product):
+    """The primary store, then the other stores that sell the product in this language."""
+    primary = primary_product_link(product)
+    others = [link for link in product_links(product, lang) if link.get('buy') and link is not primary]
+    return [button(link['url'], product_link_label(site, lang, link)) for link in ([primary] if primary else []) + others]
+
+
+def other_links(product, lang):
+    """The links that are not already store buttons."""
+    primary = primary_product_link(product)
+    return [link for link in product_links(product, lang) if link is not primary and not link.get('buy')]
 
 
 def eyebrow(label, number=None):
@@ -350,11 +363,10 @@ def feature_stage(site, product, lang, copy):
     lede, tagline = summary(copy), copy.get('tagline', '')
     lines = (f'<p class="feature-summary">{e(lede)}</p>' if lede else '') + (f'<p class="feature-tagline">{e(tagline)}</p>' if tagline and tagline != lede else '')
     figure = (f'<figure class="feature-art"><img src="{e(art)}" alt="{e(alt or name)}" width="{size[0]}" height="{size[1]}" fetchpriority="high"></figure>' if art else '')
-    primary = primary_product_link(product)
-    actions = button(detail, ui(site, lang, 'viewFeatured', name=name), bool(primary))
-    if primary:
-        actions = f'<div class="actions">{button(primary["url"], product_link_label(site, lang, primary))}{actions}</div>'
-    actions += store_note(copy)
+    stores = store_buttons(site, lang, product)
+    actions = button(detail, ui(site, lang, 'viewFeatured', name=name), bool(stores))
+    if stores:
+        actions = f'<div class="actions">{"".join(stores)}{actions}</div>'
     return f'''<section class="feature tone tone-{e(slug)}{'' if art else ' feature-plain'}" aria-labelledby="feature-{e(slug)}">
       <div class="feature-copy">
         <p class="feature-kicker">{e(kicker)}</p>
@@ -481,10 +493,8 @@ def project_row(site, product, lang, content):
     if copy.get('faq'):
         links.append((ui(site, lang, 'faqShort'), detail + '#faq'))
     links += policy_docs(site, product, lang)
-    primary = primary_product_link(product)
-    links += [(product_link_label(site, lang, link), link['url'])
-              for link in product.get('links', []) if link is not primary]
-    primary_action = button(primary['url'], product_link_label(site, lang, primary)) if primary else ''
+    links += [(product_link_label(site, lang, link), link['url']) for link in other_links(product, lang)]
+    stores = store_buttons(site, lang, product)
     link_html = ''.join(f'<a class="text-link" href="{e(href)}">{e(label)}</a>' for label, href in links)
     return f'''<article class="catalog-item catalog-{e(slug)}">
       <a class="catalog-art" href="{detail}" tabindex="-1">{media}</a>
@@ -494,8 +504,7 @@ def project_row(site, product, lang, content):
         <p class="catalog-tagline">{e(copy.get('tagline', ''))}</p>
         {paragraphs(copy.get('description', [])[:2])}
         {facts(site, lang, product)}
-        <div class="actions">{primary_action}{button(detail, ui(site, lang, 'viewProduct', name=name), bool(primary))}{link_html}</div>
-        {store_note(copy)}
+        <div class="actions">{''.join(stores)}{button(detail, ui(site, lang, 'viewProduct', name=name), bool(stores))}{link_html}</div>
       </div>
     </article>'''
 
@@ -534,8 +543,7 @@ def detail(site, product, lang, shell, content, legal_docs):
     pictured = bool(game and modes and len(shots) == len(modes))
     video = video_for(product, lang)
 
-    primary = primary_product_link(product)
-    actions = [button(primary['url'], product_link_label(site, lang, primary))] if primary else []
+    actions = store_buttons(site, lang, product)
     if steps:
         actions.append(button('#how-to', how, bool(actions)))
     if video:
@@ -543,8 +551,7 @@ def detail(site, product, lang, shell, content, legal_docs):
     if product.get('overviewVideo'):
         actions.append(button('#overview-video', copy.get('overviewVideo', {}).get('link') or video_text(site, lang, product, 'watch'), True))
     actions += [button(href, label, True) for label, href in docs[:1]]
-    actions += [button(link['url'], product_link_label(site, lang, link), True)
-                for link in product.get('links', []) if link is not primary]
+    actions += [button(link['url'], product_link_label(site, lang, link), True) for link in other_links(product, lang)]
     notice = f'<p class="notice">{e(site.t(lang, "detail.fallbackNotice", language=language_label(site, lang, fallback)))}</p>' if fallback else ''
 
     media = ''
@@ -609,7 +616,7 @@ def detail(site, product, lang, shell, content, legal_docs):
           <p class="crumb"><a href="{site.url(lang, 'products')}">{e(site.t(lang, 'nav.products'))}</a><span aria-hidden="true">/</span><span>{e(name)}</span></p>
           <div class="product-hero-top">
             <div><p class="product-summary">{e(summary(copy))}</p><h1>{e(name)}</h1><p class="product-lead">{e(copy.get('tagline', ''))}</p></div>
-            <div class="product-hero-side">{facts(site, lang, product)}<div class="actions">{''.join(actions)}</div>{store_note(copy)}</div>
+            <div class="product-hero-side">{facts(site, lang, product)}<div class="actions">{''.join(actions)}</div></div>
           </div>
           {notice}
           {media}

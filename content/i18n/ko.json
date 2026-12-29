@@ -15,7 +15,7 @@
   },
   "home": {
     "title": "Player Zero — 게임과 앱",
-    "description": "Steam에 출시된 키보드 리듬 게임 KEYCERTO와 풍경·날씨·펫이 함께하는 컴패니언 앱 Meloom을 소개합니다.",
+    "description": "Steam과 STOVE에 출시된 키보드 리듬 게임 KEYCERTO와 풍경·날씨·펫이 함께하는 컴패니언 앱 Meloom을 소개합니다.",
     "catalog": "게임과 앱",
     "catalogLink": "전체 제품",
     "aboutTitle": "회사 소개",
@@ -82,6 +82,7 @@
     "ios": "iOS",
     "windows": "Windows",
     "steam": "Steam",
+    "stove": "STOVE",
     "web": "브라우저"
   },
   "doc": {

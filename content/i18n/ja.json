@@ -82,6 +82,7 @@
     "ios": "iOS",
     "windows": "Windows",
     "steam": "Steam",
+    "stove": "STOVE",
     "web": "ブラウザ"
   },
   "doc": {

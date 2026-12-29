@@ -246,7 +246,6 @@ a:hover { color: var(--t-accent); }
 .text-link { font-weight: 600; text-decoration: underline; text-decoration-color: var(--t-line); text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); text-underline-offset: .3em; overflow-wrap: anywhere; }
 .text-link:hover { text-decoration-color: currentColor; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
-.store-note { margin: 12px 0 0; font-size: 15px; font-weight: 600; }
 
 .meta { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0 0 14px; font-size: 14px; color: var(--t-muted); }
 .meta .status { display: inline-flex; align-items: center; gap: 7px; color: var(--t-ink); }
@@ -301,6 +300,8 @@ a:hover { color: var(--t-accent); }
 .feature-facts dt { color: var(--t-muted); }
 .feature-facts dd { margin: 0; }
 .feature-copy .button { margin-top: 22px; background: transparent; color: var(--t-ink); }
+.feature-copy .actions { margin-top: 22px; }
+.feature-copy .actions .button { margin-top: 0; }
 .feature-copy .button:hover { background: var(--t-accent); color: var(--t-accent-ink); filter: none; }
 .feature-art { grid-column: art-start / full-end; grid-row: 1; align-self: center; position: relative; }
 .feature-art img { width: 100%; max-height: 620px; object-fit: cover; object-position: 0 38%; }
